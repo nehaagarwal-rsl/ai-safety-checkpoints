@@ -1,0 +1,15 @@
+{
+  "name": "task-1-sanitization",
+  "version": "1.0.0",
+  "description": "Sanitize legacy Node.js database connector code before providing it to an AI model.",
+  "main": "sanitized-connector.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "^7.5.0"
+  }
+}
